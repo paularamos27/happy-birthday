@@ -1,0 +1,522 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #fff7fb;
+    color: #4a3540;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   OPENING SCREEN
+========================= */
+
+#opening {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle at top, #ffdce9, transparent 40%),
+        linear-gradient(135deg, #fff0f6, #ffe1ed);
+
+    text-align: center;
+
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+#opening.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.opening-content {
+    padding: 30px;
+}
+
+.small-text {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.opening-content h1 {
+    font-size: clamp(40px, 8vw, 80px);
+    color: #d94f83;
+    margin-bottom: 20px;
+}
+
+.opening-content p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    border: none;
+    padding: 15px 28px;
+
+    border-radius: 50px;
+
+    background: #d94f83;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    box-shadow: 0 10px 25px rgba(217, 79, 131, 0.3);
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.03);
+    background: #c63f70;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ffd2e4, transparent 25%),
+        radial-gradient(circle at 80% 80%, #ffe5ef, transparent 30%),
+        #fff7fb;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hello {
+    font-size: 20px;
+    color: #b94b72;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 90px);
+    line-height: 1.05;
+    color: #4d2f3b;
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+    color: #d94f83;
+}
+
+.subtitle {
+    max-width: 650px;
+    margin: 0 auto 35px;
+
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section:not(.hero):not(#opening) {
+    padding: 100px 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title p {
+    color: #d94f83;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-size: clamp(30px, 5vw, 50px);
+    color: #4d2f3b;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message-section {
+    background: white;
+}
+
+.letter {
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 50px;
+
+    background: #fff7fb;
+
+    border-radius: 25px;
+
+    box-shadow: 0 15px 50px rgba(100, 40, 70, 0.08);
+
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.letter p {
+    margin-bottom: 20px;
+}
+
+.signature {
+    margin-top: 35px;
+}
+
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery-section {
+    background: #fff7fb;
+}
+
+.gallery {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+}
+
+.photo-card {
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px rgba(70, 30, 50, 0.1);
+
+    transform: rotate(-1deg);
+
+    transition: 0.4s;
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(0deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 320px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+}
+
+.photo-card p {
+    text-align: center;
+
+    padding: 15px 5px 8px;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   VIDEO
+========================= */
+
+.video-section {
+    background: white;
+
+    text-align: center;
+}
+
+.video-container {
+    max-width: 850px;
+
+    margin: auto;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 60px rgba(60, 20, 40, 0.2);
+}
+
+.video-container video {
+    display: block;
+
+    width: 100%;
+
+    max-height: 600px;
+
+    background: black;
+}
+
+
+/* =========================
+   MUSIC
+========================= */
+
+.music-section {
+    background: #fff7fb;
+
+    text-align: center;
+}
+
+.music-card {
+    max-width: 600px;
+
+    margin: auto;
+
+    padding: 45px 30px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    box-shadow: 0 15px 50px rgba(100, 40, 70, 0.1);
+}
+
+.music-icon {
+    font-size: 60px;
+
+    margin-bottom: 15px;
+
+    animation: bounce 1.5s infinite;
+}
+
+.music-card h2 {
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+.music-card p {
+    margin-bottom: 25px;
+}
+
+audio {
+    width: 100%;
+}
+
+
+/* =========================
+   FINAL SURPRISE
+========================= */
+
+.final-section {
+    min-height: 100vh;
+
+    text-align: center;
+
+    background:
+        radial-gradient(circle at center, #ffd5e5, transparent 50%),
+        #fff0f6;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.gift {
+    font-size: 130px;
+
+    cursor: pointer;
+
+    animation: bounce 1.5s infinite;
+
+    transition: 0.3s;
+}
+
+.gift:hover {
+    transform: scale(1.15);
+}
+
+.final-section h2 {
+    font-size: 35px;
+
+    margin: 15px 0;
+}
+
+#final-message {
+    display: none;
+
+    max-width: 650px;
+
+    margin-top: 35px;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow: 0 20px 60px rgba(70, 20, 50, 0.15);
+
+    animation: appear 1s ease;
+}
+
+#final-message.show {
+    display: block;
+}
+
+#final-message h1 {
+    color: #d94f83;
+
+    margin-bottom: 20px;
+
+    font-size: clamp(30px, 6vw, 55px);
+}
+
+#final-message p {
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 25px;
+
+    text-align: center;
+
+    background: #4d2f3b;
+
+    color: white;
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart {
+    position: fixed;
+
+    bottom: -30px;
+
+    font-size: 20px;
+
+    pointer-events: none;
+
+    z-index: 10000;
+
+    animation: floatHeart 6s linear forwards;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes floatHeart {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+@keyframes bounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .letter {
+        padding: 30px 22px;
+    }
+
+    .photo-card img {
+        height: 280px;
+    }
+
+    section:not(.hero):not(#opening) {
+        padding: 70px 15px;
+    }
+
+}

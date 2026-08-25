@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div class="hearts"></div>
+
+    <!-- Opening Screen -->
+    <section id="opening" class="screen">
+        <div class="opening-content">
+            <p class="small-text">I made something special for you...</p>
+
+            <h1>🎁 A Little Surprise 🎁</h1>
+
+            <p>Click the button when you're ready.</p>
+
+            <button onclick="openSurprise()">Open My Surprise 💗</button>
+        </div>
+    </section>
+
+
+    <!-- Main Website -->
+    <main id="main-content">
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-content">
+
+                <p class="hello">Today is your special day ✨</p>
+
+                <h1>
+                    Happy Birthday,
+                    <span>[NAME]</span>! 🎂
+                </h1>
+
+                <p class="subtitle">
+                    Wishing you a day filled with happiness, love,
+                    laughter, and beautiful memories. 💕
+                </p>
+
+                <button onclick="scrollToMessage()">
+                    Read My Message 💌
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- Birthday Message -->
+        <section class="message-section" id="message">
+
+            <div class="section-title">
+                <p>💌 A message for you</p>
+                <h2>Something I want you to know</h2>
+            </div>
+
+            <div class="letter">
+
+                <p>Dear <strong>[NAME]</strong>,</p>
+
+                <p>
+                    Happy Birthday! 🥹🤍
+                </p>
+
+                <p>
+                    I hope today reminds you of how special and
+                    appreciated you are. You deserve all the happiness,
+                    love, and good things life has to offer.
+                </p>
+
+                <p>
+                    Thank you for all the memories, the laughs,
+                    the conversations, and the little moments that
+                    became unforgettable.
+                </p>
+
+                <p>
+                    I hope this new chapter of your life brings you
+                    closer to your dreams and gives you many reasons
+                    to smile.
+                </p>
+
+                <p>
+                    Always remember that there are people who believe
+                    in you, support you, and are genuinely happy to
+                    see you grow.
+                </p>
+
+                <p>
+                    Enjoy your day! You deserve it. 🎂✨
+                </p>
+
+                <p class="signature">
+                    With love,<br>
+                    <strong>[YOUR NAME] 🤍</strong>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Photo Gallery -->
+        <section class="gallery-section">
+
+            <div class="section-title">
+                <p>📸 Our Memories</p>
+                <h2>Little moments, big memories</h2>
+            </div>
+
+            <div class="gallery">
+
+                <div class="photo-card">
+                    <img src="images/photo1.jpg" alt="Memory 1">
+                    <p>One of my favorite memories 🤍</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo2.jpg" alt="Memory 2">
+                    <p>Another moment I'll always remember 🥹</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo3.jpg" alt="Memory 3">
+                    <p>Look at us! 😂💕</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Video -->
+        <section class="video-section">
+
+            <div class="section-title">
+                <p>🎥 A little video</p>
+                <h2>Memories worth keeping</h2>
+            </div>
+
+            <div class="video-container">
+
+                <video controls>
+                    <source src="video/birthday-video.mp4" type="video/mp4">
+
+                    Your browser does not support video.
+                </video>
+
+            </div>
+
+        </section>
+
+
+        <!-- Music -->
+        <section class="music-section">
+
+            <div class="music-card">
+
+                <div class="music-icon">
+                    🎵
+                </div>
+
+                <h2>A song for you</h2>
+
+                <p>
+                    Play this while reading the rest of the message. 🤍
+                </p>
+
+                <audio id="music" controls>
+                    <source src="music/birthday-song.mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </section>
+
+
+        <!-- Final Surprise -->
+        <section class="final-section">
+
+            <div class="gift" onclick="openGift()">
+                🎁
+            </div>
+
+            <h2>One last surprise...</h2>
+
+            <p>Click the gift. 🎀</p>
+
+            <div id="final-message">
+
+                <h1>🎉 HAPPY BIRTHDAY! 🎉</h1>
+
+                <p>
+                    May this year be filled with unforgettable
+                    memories, genuine happiness, and dreams coming true.
+                </p>
+
+                <p>
+                    Keep smiling, keep dreaming, and never forget
+                    how amazing you are. 🤍
+                </p>
+
+                <h2>Enjoy your special day! 🎂🥳</h2>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            Made with 🤍 especially for [NAME]
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
